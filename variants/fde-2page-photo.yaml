@@ -1,0 +1,7 @@
+template: classic
+profile: fde
+photo: true
+tags: [fde]
+include_school: true
+accent_color: "#1a5276"
+sections: [summary, experience, skills, projects, education, certifications, awards, languages]

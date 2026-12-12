@@ -24,3 +24,15 @@ ai-ml:
     computer vision and object detection with PyTorch and CUDA, and LLM tooling with LangChain and
     Model Context Protocol (MCP). Combines distributed systems and HPC expertise with full-stack
     delivery (FastAPI, Next.js, Docker) to ship ML products end to end.
+
+fde:
+  headline: Forward Deployed Engineer
+  summary: >-
+    Forward Deployed Engineer with 5+ years of experience and an M.Tech in Computer Science from
+    IIT Kanpur. Works directly with customers, sales teams, and third-party developers to gather
+    requirements, ship features, and resolve production issues. Launched a public REST API that
+    accelerated partner onboarding, built end-to-end TPO financing integrations, and developed a
+    RAG pipeline that auto-populates project data from customer documents. Comfortable across the
+    full stack (React, Node.js, Python, Docker) with strong cloud (AWS, GCP, Azure) and
+    distributed systems skills to diagnose, adapt, and deliver solutions in fast-moving client
+    environments.

@@ -6,13 +6,17 @@
   end: Present
   bullets:
     - text: Designed and launched the Solargraf Public REST API and developer documentation in 4 months, reducing partner onboarding time and accelerating third-party integrations.
-      tags: [core, backend, fullstack]
+      tags: [core, backend, fullstack, fde]
+    - text: Served as the primary engineering point of contact for sales teams, installers, and TPO/lender developers over 2 years, gathering requirements, prioritizing features, and resolving critical production bugs to unblock partner launches.
+      tags: [fde]
+    - text: Developed a Retrieval-Augmented Generation (RAG) pipeline that extracts data from customer utility bills and supporting documents to auto-populate project and financing application fields, cutting manual entry time for installers.
+      tags: [fde, ai-ml, backend]
     - text: Built end-to-end backend integrations with multiple Third-Party Ownership (TPO) financing providers, automating credit, lease, and purchase workflows for solar installers and homeowners.
-      tags: [backend, fullstack]
+      tags: [backend, fullstack, fde]
     - text: Led the redesign of the solar proposal user interface, delivered in 5 months using customer feedback, increasing client engagement and product adoption.
-      tags: [fullstack, frontend]
+      tags: [fullstack, frontend, fde]
     - text: Defined engineering standards across the Solargraf platform by improving API performance, expanding automated test coverage, and mentoring engineers across teams.
-      tags: [core, backend, fullstack, ai-ml]
+      tags: [core, backend, fullstack, ai-ml, fde]
 
 - title: Software Engineer
   org: Enphase Energy
@@ -21,11 +25,11 @@
   end: 05/2023
   bullets:
     - text: Built an automated Bill of Materials (BOM) calculator with real-time pricing integration in 3 months, increasing customer satisfaction scores by 5%.
-      tags: [core, fullstack, backend]
+      tags: [core, fullstack, backend, fde]
     - text: Redesigned the Enlighten Manager dashboard, simplifying solar fleet monitoring and asset management workflows for installers.
-      tags: [fullstack, frontend]
+      tags: [fullstack, frontend, fde]
     - text: Optimized front-end rendering and back-end database queries across core installer tools, reducing latency and shortening quote turnaround time.
-      tags: [backend, fullstack, ai-ml]
+      tags: [backend, fullstack, ai-ml, fde]
 
 - title: Research Intern
   org: Centre for Development of Advanced Computing (C-DAC)
@@ -34,6 +38,6 @@
   end: 04/2018
   bullets:
     - text: Built an open-source network emulator and integrated IDE for software-defined networking (SDN), reducing setup time for researchers developing SDN applications.
-      tags: [core, backend, fullstack]
+      tags: [core, backend, fullstack, fde]
     - text: Deployed a Ceph distributed storage cluster for the SDN Online Lab, improving fault tolerance, high availability, and data retrieval speed.
-      tags: [backend, ai-ml]
+      tags: [backend, ai-ml, fde]

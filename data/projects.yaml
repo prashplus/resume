@@ -1,7 +1,7 @@
 - name: AetherScan
   stack: Next.js, FastAPI, PyTorch, Three.js, Docker
   date: "2026"
-  tags: [ai-ml, fullstack]
+  tags: [ai-ml, fullstack, fde]
   bullets:
     - Built a GPU-accelerated 3D reconstruction pipeline with Fast3R and CUDA that converts multi-view images into dense point clouds.
     - Streamed point data over WebSockets as raw Float32Array buffers, bypassing React state to render 1M+ points at 60 FPS.
@@ -17,7 +17,7 @@
   org: IIT Kanpur (M.Tech Thesis)
   stack: Apache Spark, C++, OpenMPI
   date: 08/2020 – 05/2021
-  tags: [backend, fullstack, ai-ml]
+  tags: [backend, fullstack, ai-ml, fde]
   bullets:
     - Benchmarked OpenMPI against Apache Spark on distributed clusters, comparing throughput on CPU-, memory-, and I/O-intensive workloads.
     - Analyzed performance on large scientific datasets from astrophysics, meteorology, and combustion simulations.
@@ -25,7 +25,7 @@
   org: IIT Kanpur
   stack: C++, OpenMPI, Distributed Systems
   date: 01/2020 – 05/2020
-  tags: [backend]
+  tags: [backend, fde]
   bullets:
     - Designed a cloud-aware MPI communication library that reduces the impact of network latency on distributed computation in virtualized environments.
     - Optimized MPI communication primitives to handle high-latency cloud interconnects efficiently.

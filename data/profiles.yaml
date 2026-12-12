@@ -1,7 +1,7 @@
 fullstack:
   headline: Senior Software Engineer | Full-Stack
   summary: >-
-    Senior Full-Stack Software Engineer with 5+ years of experience building scalable web platforms
+    Senior Software Engineer with 5+ years of experience building scalable web platforms
     and an M.Tech in Computer Science from IIT Kanpur. Designs and ships public REST APIs, financing
     integrations, and customer-facing React applications backed by Node.js and Python microservices.
     Applies distributed systems and high-performance computing expertise to deliver reliable,
@@ -10,25 +10,25 @@ fullstack:
 backend:
   headline: Senior Software Engineer | Backend
   summary: >-
-    Senior Backend Software Engineer with 5+ years of experience and an M.Tech in Computer Science
+    Senior Software Engineer with 5+ years of experience and an M.Tech in Computer Science
     from IIT Kanpur. Builds public REST APIs, third-party financing integrations, and low-latency
     microservices using Node.js, Python, and Java. Strong foundation in distributed systems and
     high-performance computing (Apache Spark, OpenMPI) with hands-on cloud experience across AWS,
     GCP, and Azure, Docker, and CI/CD.
 
 ai-ml:
-  headline: Software Engineer | AI / ML Systems
+  headline: Senior Software Engineer | AI / ML Systems
   summary: >-
-    Software Engineer with 5+ years of production experience and an M.Tech in Computer Science from
+    Senior Software Engineer with 5+ years of production experience and an M.Tech in Computer Science from
     IIT Kanpur, building GPU-accelerated machine learning systems: real-time 3D reconstruction,
     computer vision and object detection with PyTorch and CUDA, and LLM tooling with LangChain and
     Model Context Protocol (MCP). Combines distributed systems and HPC expertise with full-stack
     delivery (FastAPI, Next.js, Docker) to ship ML products end to end.
 
 fde:
-  headline: Forward Deployed Engineer
+  headline: Senior Software Engineer | Solutions
   summary: >-
-    Forward Deployed Engineer with 5+ years of experience and an M.Tech in Computer Science from
+    Senior Software Engineer with 5+ years of experience and an M.Tech in Computer Science from
     IIT Kanpur. Works directly with customers, sales teams, and third-party developers to gather
     requirements, ship features, and resolve production issues. Launched a public REST API that
     accelerated partner onboarding, built end-to-end TPO financing integrations, and developed a
